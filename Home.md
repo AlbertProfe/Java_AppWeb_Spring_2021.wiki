@@ -141,3 +141,18 @@ We add a new static method to test: **testClinicaMembersArray**
 	        	`System.out.println("Unknown command!");`
 	        `}`
 	    `}`
+
+[MainApplication with long-while and without static methods](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/MainApplication.java)
+
+But one last change in MainApp to resemble MVC:
+
+![MainAppFinalChange](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/mainapp.png)
+
+![View](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/view.png)
+
+![Controller](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/controller.png)
+
+
+
+
+
