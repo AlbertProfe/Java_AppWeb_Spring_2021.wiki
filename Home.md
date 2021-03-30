@@ -51,7 +51,7 @@ let's create and test the inherence structure person > student  and person > emp
 
 # Clinica2
 
-Now we are studying an intro to teacher <> course <> student relationship many to many, we are developing more and more course and teacher classes.
+Now we are studying an intro to teacher <> course <> student relationship many to many, we are developing more and more course and teacher classes. We have got 11 classes because we have added one more class: **Doctor**, so far we will not use Doctor class.
 
 We add a new static method to test: **testObjectsCourse**
 
@@ -72,5 +72,6 @@ let's create and test some teacher and course objects to study casting and how r
 1. Utilities.java
 
 ![Clinica2](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/Clinica2/clinic2.1.png)
+
 # Clinica3
 
