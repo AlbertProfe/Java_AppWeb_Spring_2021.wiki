@@ -79,3 +79,25 @@ let's create and test some teacher and course objects to study casting and how r
 
 # Clinica3
 
+We finish this exercise refactoring (just a `while `and a `menu`) MainApp to resemble MVC and adding the last feature: test clinic.
+
+### public static void testClinicaMembersArray() 
+let's create and test finally clinic and members so members will be person, student, teacher, employee and doctor
+
+We add a new static method to test: **testClinicaMembersArray**
+
+
+1. Clinica.java
+1. Course.java
+1. Doctor.java
+1. Employee.java
+1. MainApplication.java
+1. MyDate.java
+1. Person.java
+1. Student.java
+1. Teacher.java
+1. Test.java
+1. Utilities.java
+
+
+![Clinica2](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/clinic2.1.png)
