@@ -144,6 +144,8 @@ We add a new static method to test: **testClinicaMembersArray**
 
 [MainApplication with long-while and without static methods](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/MainApplication.java)
 
+### MainApp with short-while and static methods
+
 But one last change in MainApp to resemble MVC:
 
 ![MainAppFinalChange](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/mainapp.png)
