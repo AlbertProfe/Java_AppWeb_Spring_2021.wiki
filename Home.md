@@ -100,4 +100,4 @@ We add a new static method to test: **testClinicaMembersArray**
 1. Utilities.java
 
 
-![Clinica2](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/clinic2.1.png)
+![Clinica2](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/tree/master/Clinica3)
