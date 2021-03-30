@@ -24,7 +24,17 @@ so: call method > method > call constructor > create object > method return obje
 
 # Clinica1
 
-Now we are going to add some complexity, so we will have got 10 classes.
+Now we are going to add some complexity, so we will have got 10 classes. Two branches of inherence: student and employee, under employee we will got two more classes: teacher and doctor.
+
+
+Test got two more methods to test: **testObjectsStudent** and **testUtilitiesInherence** and a new Utilities class with three new utilities: **printList**, **printListExtended** and **printListExtendedClassicArray**
+
+### public static void testObjectsStudent()
+let's create and test some student and Course Objects and add these courses to that student at courses ArrayList student's field
+	 
+### public static void testUtilitiesInherence()
+let's create and test the inherence structure person > student  and person > employee and create new Class Utilities to home print utilities so we may study how array Person got all kind of objects
+
 
 1. Clinica.java
 1. Course.java
@@ -37,7 +47,7 @@ Now we are going to add some complexity, so we will have got 10 classes.
 1. Test.java
 1. Utilities.java
 
-
+![Clinica1](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/Clinica1/clinica1.png)
 
 # Clinica2
 
