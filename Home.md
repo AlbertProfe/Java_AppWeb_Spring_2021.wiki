@@ -20,7 +20,7 @@ let's create and test some objects Person and Clinica and add Person Jose to Cli
 let's create and test some objects Person with the same ORDER arguments which may cause trouble at constructor so we will create two methods which will call the constructor and return and Person object
 so: call method > method > call constructor > create object > method return object
 
-![Clinica](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/Clinica/clinic1.png)
+![Clinica](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/clinic.png)
 
 # Clinica1
 
@@ -47,7 +47,7 @@ let's create and test the inherence structure person > student  and person > emp
 1. Test.java
 1. Utilities.java
 
-![Clinica1](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/Clinica1/clinica1.png)
+![Clinica1](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/clinica1.png)
 
 # Clinica2
 
@@ -71,7 +71,7 @@ let's create and test some teacher and course objects to study casting and how r
 1. Test.java
 1. Utilities.java
 
-![Clinica2](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/Clinica2/clinic2.1.png)
+![Clinica2](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/clinic2.1.png)
 
 # Clinica3
 
