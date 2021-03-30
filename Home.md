@@ -22,6 +22,10 @@ so: call method > method > call constructor > create object > method return obje
 
 ![Clinica](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/clinic.png)
 
+![Clinica](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/clinic0.1.png)
+
+
+
 # Clinica1
 
 Now we are going to add some complexity, so we will have got 10 classes. Two branches of inherence: student and employee, under employee we will be got two more classes: teacher and doctor.
