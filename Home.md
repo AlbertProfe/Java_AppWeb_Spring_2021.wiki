@@ -79,7 +79,7 @@ let's create and test some teacher and course objects to study casting and how r
 
 # Clinica3
 
-We finish this exercise refactoring (just a `while `and a `menu`) MainApp to resemble MVC and adding the last feature: test clinic.
+We finish this exercise refactoring (just a `while` and a `menu`) MainApp to resemble MVC and adding the last feature: test clinic.
 
 ### public static void testClinicaMembersArray() 
 let's create and test finally clinic and members so members will be person, student, teacher, employee and doctor
@@ -148,10 +148,13 @@ We add a new static method to test: **testClinicaMembersArray**
 
 But one last change in MainApp to resemble MVC:
 
+static main working as general operations managment
 ![MainAppFinalChange](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/mainapp.png)
 
+static menuView working as a View at MVC
 ![View](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/view.png)
 
+static controller working as a Controller at MVC
 ![Controller](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/controller.png)
 
 
