@@ -30,7 +30,7 @@ let's create and test the inherence structure person > student  and person > emp
 ### public Class Utilities
 
 
-> We also create a `Utilities Class` just to be able to **store and call** `static methods` that solve particular situations like printing arrays. These `static methods` will be reusable from many spots of the program.
+> We also create a `Utilities Class` just to be able to **store and be called** `static methods` that solve particular situations like printing arrays. These `static methods` will be reusable from many spots of the program many times as we need.
 
 [Utilities Class](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/Clinica1/src/clinica/Utilities.java)
 
