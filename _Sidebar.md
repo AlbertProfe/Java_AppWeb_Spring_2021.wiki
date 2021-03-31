@@ -1,1 +1,0 @@
-[more on Clinica3](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/wiki/Clinica3)
