@@ -40,7 +40,7 @@ and how we solve overloading Constructor confusing call, [with a builder pattern
 > watch out on **laura** object the second parameter: 18 is **NOT** an `int` age, it is an `int` weight
 		 
 
-`Person toni =  Person.personConstructorAge("Toni Lopez", **18**, 1,1,1980);`
+`Person toni =  Person.personConstructorAge("Toni Lopez",` **18**`, 1,1,1980);`
 
 `Person laura = Person.personConstructorWeigth("Laura Gasol", **60**, 1,7,1992);`
 		
