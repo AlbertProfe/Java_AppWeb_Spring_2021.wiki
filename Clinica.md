@@ -20,10 +20,24 @@ so: call method > method > call constructor > create object > method return obje
 
 ![Clinica](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/clinic0.0.png)
 
-![Clinica](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/clinic0.1.png)
-
 we create Test class to simplify MainApp:
 
 [MainApplication Class](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/Clinica/src/clinica/MainApplication.java)
 
 [Test Class](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/Clinica/src/clinica/Test.java)
+
+![Clinica](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/clinic0.1.png)
+
+and Person:
+
+![Person0](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/person_0.png)
+
+and how we solve overloading Constructor confusing call: 
+> from Person we create an object called Toni with a static method that call to the REAL constructor
+		 
+
+`Person toni =  Person.personConstructorAge("Toni Lopez", 18, 1,1,1980);`
+`Person laura = Person.personConstructorWeigth("Laura Gasol", 60, 1,7,1992);`
+		
+
+![Person0](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/method_constr.png)
