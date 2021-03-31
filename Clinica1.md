@@ -26,6 +26,7 @@ let's create and test the inherence structure person > student  and person > emp
 ![Clinica1](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/clinica1.png)
 
 
+### public Class Utilities
 
 > We also create a `Utilities Class` just to be able to **store and call** `static methods` that solve particular situations like printing arrays. These `static methods` will be reusable from many spots of the program.
 
