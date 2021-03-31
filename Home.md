@@ -148,13 +148,13 @@ We add a new static method to test: **testClinicaMembersArray**
 
 But one last change in MainApp to resemble MVC:
 
-static main working as general operations managment
+`static main` working as general operations managment
 ![MainAppFinalChange](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/mainapp.png)
 
-static menuView working as a View at MVC
+`static menuView` working as a View at MVC
 ![View](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/view.png)
 
-static controller working as a Controller at MVC
+`static controller` working as a Controller at MVC
 ![Controller](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/controller.png)
 
 
