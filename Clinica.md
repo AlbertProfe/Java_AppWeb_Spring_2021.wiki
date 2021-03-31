@@ -21,3 +21,9 @@ so: call method > method > call constructor > create object > method return obje
 ![Clinica](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/clinic0.0.png)
 
 ![Clinica](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/clinic0.1.png)
+
+we create Test class to simplify MainApp:
+
+[MainApplication Class](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/Clinica/src/clinica/MainApplication.java)
+
+[Test Class](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/Clinica/src/clinica/Test.java)
