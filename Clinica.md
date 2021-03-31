@@ -35,6 +35,9 @@ and Person:
 and how we solve overloading Constructor confusing call, [with a builder pattern](//https://en.wikipedia.org/wiki/Builder_pattern): 
 > thanks to class Person we may create an object called **toni** (or **laura**) with a `static method` that calls the REAL constructor which creates the REAL object (the `static method` just makes the call) without **age** or **weight** (confusing parameters due to the order at parameters list), so we may create two objects, one with age and another with weight.
 
+![Constructor](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/method_constr.png)
+
+
 > watch out on **toni** object the second parameter: 18 is an `int` age
 
 > watch out on **laura** object the second parameter: 18 is **NOT** an `int` age, it is an `int` weight
@@ -45,4 +48,5 @@ and how we solve overloading Constructor confusing call, [with a builder pattern
 `Person laura = Person.personConstructorWeigth("Laura Gasol", 60, 1,7,1992);`
 		
 
-![Person0](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/method_constr.png)
+![Constructor_watch](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/method_constructor.png)
+
