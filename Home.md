@@ -21,7 +21,6 @@ Now we are going to add some complexity, so we will have got 10 classes. Two bra
 
 Test got two more static methods to test: **testObjectsStudent** and **testUtilitiesInherence** and a new Utilities class with three new utilities: **printList**, **printListExtended** and **printListExtendedClassicArray**
 
-[more on Clinica1](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/wiki/Clinica1)
 
 1. Clinica.java
 1. Course.java
@@ -34,7 +33,7 @@ Test got two more static methods to test: **testObjectsStudent** and **testUtili
 1. Test.java
 1. Utilities.java
 
-
+[more on Clinica1](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/wiki/Clinica1)
 
 # Clinica2
 
@@ -63,8 +62,6 @@ We finish this exercise refactoring (just a `while` and a `menu`) MainApp to res
 
 We add a new static method to test: **testClinicaMembersArray**
 
-[more on Clinica3](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/wiki/Clinica3)
-
 1. Clinica.java
 1. Course.java
 1. Doctor.java
@@ -77,3 +74,4 @@ We add a new static method to test: **testClinicaMembersArray**
 1. Test.java
 1. Utilities.java
 
+[more on Clinica3](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/wiki/Clinica3)
