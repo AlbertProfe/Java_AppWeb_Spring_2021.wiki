@@ -25,8 +25,7 @@ let's create and test some teacher and course objects to study casting and how r
 ###  public Class Teacher()
 
 
-`public class Teacher extends Employee{
-	
+``public class Teacher extends Employee{`
 	private ArrayList<Course> courses;
 	private double paymentPerCourse;
 	private double salaryAsTeacher = 0.0;
@@ -35,7 +34,8 @@ let's create and test some teacher and course objects to study casting and how r
 		super();
 		
 	}
-	public Teacher(String name, int day, int month, int year, double basicSalary, double salaryEmployee,double paymentPerCourse) {
+	public Teacher(String name, int day, int month, int year,
+                double basicSalary, double salaryEmployee,double paymentPerCourse) {
 		super(name, day, month, year, basicSalary, salaryEmployee);
 		this.paymentPerCourse = paymentPerCourse;
 		this.courses = new ArrayList<Course>();
@@ -79,7 +79,8 @@ let's create and test some teacher and course objects to study casting and how r
 				+ "\n number of courses: " + this.getCourses().size()
 				+ "\n [courses=" + courses + " ]"
 				+ "\n paymentPerCourse: " + paymentPerCourse
-				+ "\n salaryAsTeacher: " + this.getSalary();
+				+ "\n salaryAsTeacher: " + paymentPerCourse * this.getCourses().size() 
+				+ "\n salary Total: " + this.getSalary();
 	}
 	
 	//... getters and setters
