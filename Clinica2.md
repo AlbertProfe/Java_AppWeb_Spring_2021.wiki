@@ -24,6 +24,7 @@ let's create and test some teacher and course objects to study casting and how r
 
 ###  public Class Teacher()
 
+
 `public class Teacher extends Employee{
 	
 	private ArrayList<Course> courses;
