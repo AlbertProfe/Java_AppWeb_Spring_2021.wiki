@@ -102,6 +102,9 @@ We add a new static method to test: **testClinicaMembersArray**
 
 ![Clinica2](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/clinic3.0.png)
 
+### MainApp with long-while
+
+
             `while (true) {`
 	    	
 	    	`//In MVR pattern design this lines are considered the View tier`
