@@ -21,3 +21,67 @@ let's create and test some teacher and course objects to study casting and how r
 1. Utilities.java
 
 ![Clinica2](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/clinic2.1.png)
+
+###  public Class Teacher()
+
+`public class Teacher extends Employee{
+	
+	private ArrayList<Course> courses;
+	private double paymentPerCourse;
+	private double salaryAsTeacher = 0.0;
+	
+	public Teacher() {
+		super();
+		
+	}
+	public Teacher(String name, int day, int month, int year, double basicSalary, double salaryEmployee,double paymentPerCourse) {
+		super(name, day, month, year, basicSalary, salaryEmployee);
+		this.paymentPerCourse = paymentPerCourse;
+		this.courses = new ArrayList<Course>();
+		
+	}
+	public Teacher(String name, int height, int weigth) {
+		super(name, height, weigth);
+		// TODO Auto-generated constructor stub
+	}
+		
+	@Override
+	public double getSalary () {
+		return this.getSalaryAsTeacher() + basicSalary + salaryEmployee;
+	}
+	
+	public void addCourse (Course course) {
+		this.courses.add(course);
+		//setSalaryAsTeacher();
+	}
+	
+	public void removeCourse (Course course) {
+		this.courses.remove(course);
+		//setSalaryAsTeacher();
+	}
+	public ArrayList<Course> getCourses() {
+		return courses;
+	}
+	
+	public double getSalaryAsTeacher() {
+		setSalaryAsTeacher();
+		return salaryAsTeacher;
+	}
+	
+	public void setSalaryAsTeacher() { 
+		  this.salaryAsTeacher = this.courses.size() * this.paymentPerCourse;
+	}
+	
+	@Override
+	public String toString() {
+		return "Teacher" + super.toString()
+				+ "\n number of courses: " + this.getCourses().size()
+				+ "\n [courses=" + courses + " ]"
+				+ "\n paymentPerCourse: " + paymentPerCourse
+				+ "\n salaryAsTeacher: " + this.getSalary();
+	}
+	
+	//... getters and setters
+	
+	
+}`
