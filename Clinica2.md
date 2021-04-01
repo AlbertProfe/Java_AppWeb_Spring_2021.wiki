@@ -25,11 +25,10 @@ let's create and test some teacher and course objects to study casting and how r
 ###  public Class Teacher()
 
 Teacher's fileds: 
-[public Class Teacher](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/Clinica2/src/clinica/Teacher.java)
+[public Class Teacher](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/Clinica2/src/clinica/teaccher.java)
+
 
 Constructor: `super`**send up** six parameters, five to Employee's constructor (`salaryEmployee`) and then from that spot `Employee` (name, day, month, year, basicSalary), five to Person's constructor. Once Employee's constructor and Person's constructor have created the object, just then they return to Teacher's constructor to make the rest of the job: `this.paymentPerCourse` and create the `ArrayList courses`
-![teacher](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/teaccher_.png)
-
 ![teacher_constructor](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/teaccher_constructor.png)
 
 ![teaccher_course](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/teaccher_course.png)
