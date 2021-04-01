@@ -24,6 +24,9 @@ let's create and test some teacher and course objects to study casting and how r
 
 ###  public Class Teacher()
 
+[https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/Clinica2/src/clinica/Teacher.java](Teacher Class)
+
+
 Teacher's fileds:
 
 ![teacher](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/teaccher_.png)
@@ -53,6 +56,11 @@ Getters and setter from the IDE:
 toString, we create a custom toString, so we text @Override and the teacher's data with the super to create the string from Employee's and Person's data.
 
 ![teaccher_tostring](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/teaccher_tostring.png)
+
+Teacher Class code:
+
+***
+
 
 `public class Teacher extends Employee{`
 	`private ArrayList<Course> courses;`
