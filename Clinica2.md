@@ -24,6 +24,9 @@ let's create and test some teacher and course objects to study casting and how r
 
 ###  public Class Teacher()
 
+[public Class Teacher](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/Clinica2/src/clinica/Teacher.java)
+
+
 
 `public class Teacher extends Employee{`
 	`private ArrayList<Course> courses;`
