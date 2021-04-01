@@ -24,18 +24,33 @@ let's create and test some teacher and course objects to study casting and how r
 
 ###  public Class Teacher()
 
-Teacher's fileds: 
-[public Class Teacher](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/Clinica2/src/clinica/teaccher.java)
+Teacher's fileds:
+
+![teacher](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/teaccher_.png)
 
 
 Constructor: `super`**send up** six parameters, five to Employee's constructor (`salaryEmployee`) and then from that spot `Employee` (name, day, month, year, basicSalary), five to Person's constructor. Once Employee's constructor and Person's constructor have created the object, just then they return to Teacher's constructor to make the rest of the job: `this.paymentPerCourse` and create the `ArrayList courses`
+
+
 ![teacher_constructor](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/teaccher_constructor.png)
+
+
+We need to create the `course methods` just to add/remove the object's course from the `ArrayList courses`
 
 ![teaccher_course](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/teaccher_course.png)
 
+
+We also need to create the `getSalary` method, that will inherence `basicSalary` from Person, `salaryEmployee` from Employee and then calculate the teacherAsSalary as paymentPerCourse * the size of the arrayList `courses`, so `paymentPerCourse * this.getCourses().size()`
+
 ![teacher_getsalary](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/teaccher_getsalary.png)
 
+
+Getters and setter from the IDE:
+
 ![teaccher_gettersettersalary](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/teaccher_gettersettersalary.png)
+
+
+toString, we create a custom toString, so we text @Override and the teacher's data with the super to create the string from Employee's and Person's data.
 
 ![teaccher_tostring](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/teaccher_tostring.png)
 
