@@ -109,3 +109,10 @@ public class Teacher extends Employee{
 	
 	
 }
+
+We also discuss polymorphism and compilation time vs execution (running) time at `public static void testObjectsCourse()`
+
+![test object course and test polymorphism](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/testObjectsCourse.png)
+
+Compilation time vs running time:
+![Compilation vs running](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/compilevsrunning.png)
