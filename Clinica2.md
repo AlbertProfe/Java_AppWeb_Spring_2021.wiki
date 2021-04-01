@@ -26,7 +26,17 @@ let's create and test some teacher and course objects to study casting and how r
 
 [public Class Teacher](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/Clinica2/src/clinica/Teacher.java)
 
+![teacher](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/teaccher_.png)
 
+![teacher_constructor](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/teaccher_constructor.png)
+
+![teaccher_course](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/teaccher_course.png)
+
+![teacher_getsalary](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/teaccher_getsalary.png)
+
+![teaccher_gettersettersalary](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/teaccher_gettersettersalary.png)
+
+![teaccher_tostring](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/teaccher_tostring.png)
 
 `public class Teacher extends Employee{`
 	`private ArrayList<Course> courses;`
