@@ -23,6 +23,18 @@ let's create and test the inherence structure person > student  and person > emp
 1. Test.java
 1. Utilities.java
 
+### Basic model
+Just inherence with two branches: student / employee
+![Clinica1.1](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/clinica1.1.png)
+
+### Simple model
+Just inherence with two branches and one more deep level from employee: student / employee-teacher
+![Clinica1.1.1](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/clinica1.1.1.png)
+
+
+
+### Linked model
+With courses that link employee-teacher and student (_we will study next weeks many-to-many relationships_)
 ![Clinica1](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/images/clinica1.png)
 
 
